@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Peru/Semana 2.md",
+                "file": "Base de datos/Semana 1.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Semana 2"
+              "title": "Semana 1"
             }
           }
         ]
@@ -190,13 +190,15 @@
   },
   "active": "73355846114d8f8d",
   "lastOpenFiles": [
+    "Base de datos/Semana2.md",
+    "Base de datos/Semana2.md~",
+    "Base de datos/Semana 1.md",
+    "Base de datos/Ramakrishna.md",
+    "Peru/Semana 2.md",
+    "ARCH/snap_btfrs.md",
     "Peru/Semana 2.md~",
     "Base de datos/Untitled.md~",
     "ARCH/optimizaciones.md",
-    "Peru/Semana 2.md",
-    "ARCH/snap_btfrs.md",
-    "Base de datos/Ramakrishna.md",
-    "Base de datos/Untitled.md",
     "README.md",
     "AGENTS.md",
     "Peru",
