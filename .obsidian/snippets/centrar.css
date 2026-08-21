@@ -1,0 +1,12 @@
+/* Centrar diagramas Mermaid */
+.mermaid {
+    display: flex !important;
+    justify-content: center !important;
+    margin: 0 auto;
+}
+
+/* Centrar Tablas */
+.markdown-rendered table {
+    margin-left: auto;
+    margin-right: auto;
+}

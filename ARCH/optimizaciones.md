@@ -1,8 +1,8 @@
-# 🚀 Guía de Optimización Definitiva: Arch Linux + KDE Plasma (Wayland)
+# Guía de Optimización Definitiva: Arch Linux + KDE Plasma (Wayland)
 
-**Entorno:** KDE Plasma 6 (Wayland)
-**Hardware:** HP Pavilion Gaming Laptop (AMD Ryzen 7 4800H + NVIDIA GTX 1650 Ti Mobile)
-**Sistema de Archivos:** BTRFS
+> **Entorno:** KDE Plasma 6 (Wayland)
+> **Hardware:** HP Pavilion Gaming Laptop (AMD Ryzen 7 4800H + NVIDIA GTX 1650 Ti Mobile)
+> **Sistema de Archivos:** BTRFS
 
 ---
 

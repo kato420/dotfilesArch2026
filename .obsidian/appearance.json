@@ -1,1 +1,8 @@
-{}
+{
+  "cssTheme": "Cupertino",
+  "accentColor": "",
+  "theme": "obsidian",
+  "enabledCssSnippets": [
+    "centrar"
+  ]
+}
